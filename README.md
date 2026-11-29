@@ -9,6 +9,7 @@
 | 레포 | 한 줄 | 결과 |
 |---|---|---|
 | [**paid-job-lab**](https://github.com/semInDev/paid-job-lab) | 유료 편수 차감·환불을 겹친 요청에도 각 1회로 지키고, DB 커밋과 Batch 제출 사이에서 서버가 멈출 때의 잘못된 환불을 재현 | 동시 요청 200건 오류 응답 180건 → 0건 · 잘못된 환불 상황마다 100번 → 0번 |
+| [**webhook-idempotency-lab**](https://github.com/semInDev/webhook-idempotency-lab) | 탈퇴 웹훅을 서명 검증 후 동시·중복·실패 재시도에도 회원당 한 번만 처리하고, 정지를 토큰이 아닌 요청마다 확인 | 정리 도중 실패 + 중복 19건: 정리 누락 50명 → 0명 · 정지 뒤 통과 요청 최대 59건 → 0건 |
 | [**jwks-cache-lab**](https://github.com/semInDev/jwks-cache-lab) | 인증 요청마다 붙던 공개키 왕복을 캐시로 없애고, 캐시가 만드는 새 위험(만료 순간 몰림·위조 kid·인증 서비스 장애)까지 재현 | 같은 순간 4,000건 p99 4,262ms → 33ms · 만료 순간 외부 호출 200회 → 1회 |
 
 ## 프로젝트
