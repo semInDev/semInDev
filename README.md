@@ -1,6 +1,6 @@
 <h1>박세민 · Backend</h1>
 
-데이터가 어긋나거나 응답이 느려지는 지점을 직접 재현해 찾고, 전후를 숫자로 확인해 고치는 백엔드 개발자입니다.
+데이터 정합성이 깨지는 경계(동시 요청·이중 쓰기·재시도)와 p99 지연 병목을 재현해 원인을 찾고, 개선 효과를 수치로 검증하는 백엔드 개발자입니다.
 
 [![Blog](https://img.shields.io/badge/Blog-seminrevolution.tistory.com-1f2328?style=flat-square)](https://seminrevolution.tistory.com/)
 
